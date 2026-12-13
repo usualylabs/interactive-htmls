@@ -1,0 +1,12 @@
+{
+  "slug": "life-in-the-uk-timeline",
+  "title": "Life in the UK Test Timeline",
+  "version": "1.1.0",
+  "status": "approved",
+  "summary": "Revise for the Life in the UK test on one zoomable, draggable timeline from the end of the ice age to today, with every date the test asks about, plus grouped facts on values, places, government, law, festivals, sport, culture and everyday life. Detailed reading mode hides answers so you can test yourself; Final refresh mode shows one line each with answers. Mark what you know and hide it. Written in our own words from the official handbook; coverage checked against 575 practice questions. Fully offline.",
+  "category": "UK Visas & Related",
+  "data_sources": ["Life in the United Kingdom: A Guide for New Residents, 3rd edition (facts restated in our own words, no text copied)", "Coverage check against 575 questions from 25 free online practice tests (question wording not reproduced; only per-topic counts kept)", "GOV.UK Life in the UK Test page (OGL v3.0)"],
+  "external_requests": false,
+  "data_last_checked": "2026-12",
+  "licence": "All rights reserved"
+}

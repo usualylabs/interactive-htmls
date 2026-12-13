@@ -1,0 +1,22 @@
+# Changelog – Blockchain, Hands On
+Format: [Keep a Changelog](https://keepachangelog.com/), versions: [SemVer](https://semver.org/).
+
+## [1.3.0] – 2026-12-12
+### Changed
+- Same screen sizes as every other tool: phone layout under 700px wide, tablet from 700px, laptop from 1024px. The page also knows whether it is used by touch or mouse, phones no longer zoom in when you tap a text box, and shared buttons are bigger on touch screens.
+
+## [1.2.0] – 2026-12-12
+### Added
+- **Start over** button next to the theme menu: after a confirmation it clears this tool's saved answers in this browser and any inputs held in the page address, then reloads the tool fresh. The theme choice and other tools' data are kept.
+
+## [1.1.0] – 2026-12-12
+### Added
+- Six colour themes shared across all Usualy Labs pages: Forest, Ocean, Sunset, Blossom (light), Meadow (light) and Midnight, plus Auto (Meadow on a light device, Forest on a dark one). Pick one from the Theme menu; the choice is remembered in this browser and applies to every tool.
+
+## [1.0.0] – 2026-11-12
+### Added
+- First public release.
+- "About & sources" panel in the top bar: what is real and what is simulated, sources and credits, privacy note and disclaimer.
+### Changed
+- Fonts are embedded, so the page makes no network requests.
+- "All tools" link points to the site's landing page.

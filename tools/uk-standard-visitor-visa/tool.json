@@ -1,0 +1,12 @@
+{
+  "slug": "uk-standard-visitor-visa",
+  "title": "Standard Visitor Visa",
+  "version": "1.6.0",
+  "status": "approved",
+  "summary": "Bring family or friends to the UK on a Standard Visitor visa. Full path: a questionnaire gives advice on who should sponsor and how long a visa to ask for, a full document checklist grouped as on the visa centre's upload page, and a cover letter, invitation letter and affidavit to download in Word. Lite path: about fifteen quick choices, with every personal detail left as a placeholder to fill in Word. eVisa steps included. Not legal advice. Fully offline.",
+  "category": "UK Visas & Related",
+  "data_sources": ["GOV.UK Standard Visitor visa and eVisa pages (OGL v3.0)", "Experience of past family visit applications"],
+  "external_requests": false,
+  "data_last_checked": "2026-12",
+  "licence": "All rights reserved"
+}
