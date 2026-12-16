@@ -15,7 +15,7 @@ A free, single-file checklist of every place to update your address when you mov
 GOV.UK guidance (Open Government Licence v3.0), the NHS website, and each organisation's own website, linked as published and checked December 2026. Priorities and tips are Usualy Labs' own, from past moves. No endorsement or affiliation with any organisation listed.
 
 ## Privacy
-No network requests, cookies or analytics. Ticks, filters and your own items are saved in your browser's local storage only; "Reset ticks" clears them.
+No cookies; the only network request is one anonymous visit count (Cloudflare Web Analytics). Ticks, filters and your own items are saved in your browser's local storage only; "Reset ticks" clears them.
 
 ## Limits
 - UK only, and general: it can't know every account you have.

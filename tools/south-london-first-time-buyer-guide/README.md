@@ -20,7 +20,7 @@ A free, single-file interactive tool for people buying their first home in South
 See the **About & sources** tab. All data comes from official open-data publishers and OpenStreetMap; credit belongs to them.
 
 ## Privacy
-Nothing is collected by Usualy Labs. Lookups go from your browser straight to the public services named in the tool. Saved items stay in your browser's local storage.
+Nothing about you is collected by Usualy Labs. Lookups go from your browser straight to the public services named in the tool. Saved items stay in your browser's local storage.
 
 ## Limitations
 - Rates and thresholds were last checked **October 2026**. They change; always confirm on GOV.UK.

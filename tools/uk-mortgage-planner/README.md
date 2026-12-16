@@ -20,7 +20,7 @@ Plus: theme switcher (auto, light, dark), copy-a-share-link, export/import of yo
 HMRC / GOV.UK (Stamp Duty Land Tax from 1 April 2025, Income Tax, National Insurance), Student Loans Company thresholds, GOV.UK Lifetime ISA rules, 2026/27 council tax Band D figures, Bank of England Bank Rate. Mortgage rates, fees, income multiples, running costs and investment returns are **illustrative assumptions** you should replace with your own quotes. Full credits are in the tool's About section.
 
 ## Privacy
-No network requests at all. Inputs are stored only in your browser. A share link contains your inputs, so only send it to people you trust.
+No network requests apart from one anonymous, cookie-free visit count. Inputs are stored only in your browser. A share link contains your inputs, so only send it to people you trust.
 
 ## Limitations
 - Stamp duty is for England and Northern Ireland only (not Scotland's LBTT or Wales's LTT).

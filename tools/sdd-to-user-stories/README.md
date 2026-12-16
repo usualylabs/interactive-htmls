@@ -20,7 +20,7 @@ Light, dark or automatic theme.
 Only the document you load. Story and acceptance-criteria formats and the INVEST quality checks are general agile practices. Word files are read with mammoth.js (BSD 2-Clause, with JSZip, MIT) and PDFs with PDF.js (Apache 2.0), both embedded in the page.
 
 ## Privacy
-No network requests. Documents are read in your browser and never uploaded. If you paste a prompt into an AI assistant, that text goes to the AI provider you chose, so only do that if your organisation allows it. The "Run with Claude" button only appears when the page is opened inside Claude as an artifact, never on the public website. Never attach a real design document to a GitHub issue.
+No network requests apart from one anonymous, cookie-free visit count. Documents are read in your browser and never uploaded. If you paste a prompt into an AI assistant, that text goes to the AI provider you chose, so only do that if your organisation allows it. The "Run with Claude" button only appears when the page is opened inside Claude as an artifact, never on the public website. Never attach a real design document to a GitHub issue.
 
 ## Limits
 - Drafts depend on how clearly the document states its requirements; always review them.
