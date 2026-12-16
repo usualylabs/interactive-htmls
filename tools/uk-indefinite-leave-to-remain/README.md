@@ -28,7 +28,7 @@ The documents and letters are in the companion tool [ILR Documents and Letters](
 - No real applicant's details are included; the examples use invented names and dates.
 
 ## Privacy
-No network requests, cookies or analytics. Answers stay in the browser tab and are lost when it closes, unless you save them to a file on your own device. Only the theme choice is remembered.
+No cookies; the only network request is one anonymous visit count (Cloudflare Web Analytics). Answers stay in the browser tab and are lost when it closes, unless you save them to a file on your own device. Only the theme choice is remembered.
 
 ## Limits
 - Simplifies the rules. It can't judge exceptional absences, whether a gap can be disregarded, pre-2018 transitional absence rules, or routes it doesn't list (for example UK Ancestry, BN(O) or private life).

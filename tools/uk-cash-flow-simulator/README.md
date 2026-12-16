@@ -14,7 +14,7 @@ A free, single-file simulator that shows when money actually lands in and leaves
 GOV.UK bank holiday rules, the public Bacs processing cycle (Pay.UK), HMRC payment and filing deadlines. Failure rates, retry success, card settlement times, fees and sales figures are illustrative assumptions. Full credits are in the About section.
 
 ## Privacy
-No network requests. Inputs are stored only in your browser.
+No network requests apart from one anonymous, cookie-free visit count. Inputs are stored only in your browser.
 
 ## Limitations
 - Bank holidays are calculated from the standard rules; one-off holidays (e.g. royal events) need adding manually.

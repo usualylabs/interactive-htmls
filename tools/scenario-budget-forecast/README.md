@@ -18,7 +18,7 @@ A free, single-file budgeting and forecasting tool that works with data from any
 Only the data you load. Forecast methods are standard techniques. The sample locations, accounts and figures are made up. Excel and CSV files are read and written with SheetJS Community Edition (Apache 2.0), embedded in the page.
 
 ## Privacy
-No network requests. Files and pasted data are read in your browser and never uploaded. Datasets are kept in your browser's storage (IndexedDB) on this device; settings in local storage. Share links and the settings file contain settings and scenarios, not your data. Never attach real company data to a GitHub issue.
+No network requests apart from one anonymous, cookie-free visit count. Files and pasted data are read in your browser and never uploaded. Datasets are kept in your browser's storage (IndexedDB) on this device; settings in local storage. Share links and the settings file contain settings and scenarios, not your data. Never attach real company data to a GitHub issue.
 
 ## Limits
 - Monthly periods; one planning year at a time.

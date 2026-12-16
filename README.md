@@ -1,6 +1,6 @@
 # Interactive HTMLs
 
-Free, single-file interactive tools by **Usualy Labs**. Each tool is one HTML file: nothing to install, no account, no tracking, and most work offline.
+Free, single-file interactive tools by **Usualy Labs**. Each tool is one HTML file: nothing to install, no account, no cookies (visits are only counted anonymously), and most work offline.
 The [home page](https://usualylabs.github.io/interactive-htmls/) groups the tools into themes: Music & Entertainment, Money & Tax, Property & Home, Business & Work, Education & Learning, and UK Visas & Related.
 Every tool has a light, dark or automatic theme.
 
@@ -34,7 +34,7 @@ Every tool has a light, dark or automatic theme.
 Each tool folder has its own README (what it does, data sources, privacy, limits) and CHANGELOG (version history). Releases are tagged per tool as `<tool>-vX.Y.Z`.
 
 ## Principles
-- **Private by design.** Usualy Labs collects nothing. See [PRIVACY.md](PRIVACY.md).
+- **Private by design.** Usualy Labs collects nothing about you. See [PRIVACY.md](PRIVACY.md).
 - **Credit the source.** Every tool credits its data publishers and licences in its About section. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - **Not advice.** See [DISCLAIMER.md](DISCLAIMER.md).
 

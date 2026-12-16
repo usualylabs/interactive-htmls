@@ -17,7 +17,7 @@ A free, single-page explainer: follow one payment through a working blockchain o
 The Bitcoin white paper (Nakamoto, 2008) for the ideas; NIST FIPS 180-4 (SHA-256) and FIPS 186-5 (ECDSA); the W3C Web Cryptography API; the FCA's crypto risk guide. Names and amounts are made up. Links are in the tool's About panel.
 
 ## Privacy
-No network requests. Keys are created by your browser and discarded when you close the page. Only your theme choice is remembered.
+No network requests apart from one anonymous, cookie-free visit count. Keys are created by your browser and discarded when you close the page. Only your theme choice is remembered.
 
 ## Limitations
 - A teaching model: the chain and network are simulated on the page and aren't connected to any real blockchain.

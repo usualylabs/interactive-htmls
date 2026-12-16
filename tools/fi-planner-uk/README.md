@@ -13,7 +13,7 @@ A free, single-file planner for working out when you could stop working, using U
 HMRC 2026/27 tax and NI; GOV.UK ISA, LISA and pension rules; DWP State Pension. Returns, inflation and volatility are editable assumptions. Full credits are in the About section.
 
 ## Privacy
-No network requests. Inputs are stored only in your browser.
+No network requests apart from one anonymous, cookie-free visit count. Inputs are stored only in your browser.
 
 ## Limitations
 - Tax figures last checked October 2026. Pension and ISA rules change.
