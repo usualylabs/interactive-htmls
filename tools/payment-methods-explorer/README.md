@@ -14,7 +14,7 @@ A free, single-file guide to how people pay around the world, for anyone selling
 Indicative, compiled from public scheme, central bank and regulator information and public market reports; reason codes from Pay.UK/Bacs, EPC SEPA rulebooks, Nacha and ISO standards. Rates and fees are illustrative assumptions, not data from any provider. Full credits are in the About section.
 
 ## Privacy
-No network requests apart from one anonymous, cookie-free visit count. Inputs are stored only in your browser.
+No network requests. Inputs are stored only in your browser.
 
 ## Disclaimer
 General education only, not legal, compliance or commercial advice. Brand names are trade marks of their owners; no affiliation or endorsement.

@@ -1,6 +1,10 @@
 # Changelog – Standard Visitor Visa
 Format: [Keep a Changelog](https://keepachangelog.com/), versions: [SemVer](https://semver.org/).
 
+## [1.7.0] – 2026-12-24
+### Added
+- Four more colour themes: Emerald (light), Graphite, Editorial (light) and Editorial night, as in the OpenBaya app. That makes ten plus Auto, and the choice still applies to every Usualy Labs page.
+
 ## [1.6.0] – 2026-12-12
 ### Changed
 - Same screen sizes as every other tool: phone layout under 700px wide, tablet from 700px, laptop from 1024px. The page also knows whether it is used by touch or mouse, phones no longer zoom in when you tap a text box, and shared buttons are bigger on touch screens.

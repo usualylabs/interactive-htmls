@@ -20,7 +20,7 @@ Reads statements from **PDF, Excel or CSV**. Auto / Light / Dark theme.
 Only your own files. The tool adds no outside data. The sample companies and figures are made up. Excel and CSV are read with SheetJS Community Edition and PDFs with PDF.js, both embedded in the page.
 
 ## Privacy
-No network requests apart from one anonymous, cookie-free visit count. Files are read inside your browser and never uploaded. Records and settings are kept in your browser's own storage (IndexedDB). Folder access uses your browser's permission prompt (Chrome and Edge). Don't attach real statements to GitHub issues: issues are public.
+No network requests. Files are read inside your browser and never uploaded. Records and settings are kept in your browser's own storage (IndexedDB). Folder access uses your browser's permission prompt (Chrome and Edge). Don't attach real statements to GitHub issues: issues are public.
 
 ## Limitations
 - PDF reading depends on the PDF containing text; scanned images aren't read.

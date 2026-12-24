@@ -1,7 +1,7 @@
 {
   "slug": "uk-indefinite-leave-to-remain",
   "title": "ILR Eligibility Calculator",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "status": "approved",
   "summary": "Work out the date you can apply for UK indefinite leave to remain (ILR): Skilled Worker direct entry, switching visas inside the UK, partner routes and 10-year long residence. Checks the 180-day absence rule on a rolling basis, shows a timeline, other requirements and an indicative date under the announced earned settlement rules. Documents and letters are in the companion tool ILR Documents and Letters. Not legal advice. Fully offline.",
   "category": "UK Visas & Related",

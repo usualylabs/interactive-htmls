@@ -17,7 +17,7 @@ A free, single-file planner for working out the UK Capital Gains Tax on selling 
 GOV.UK and HMRC guidance: Capital Gains Tax allowances and rates, Income Tax bands and Personal Allowance, gifts to a spouse, share matching rules, Sharesave, ISAs and Self Assessment deadlines. Links are in the tool's **About, data sources and disclaimer** section. Figures shown when the page opens are made-up examples.
 
 ## Privacy
-No network requests apart from one anonymous, cookie-free visit count. Nothing you type is saved or sent anywhere. Only your theme choice is remembered, in your own browser.
+No network requests. Nothing you type is saved or sent anywhere. Only your theme choice is remembered, in your own browser.
 
 ## Limitations
 - Rates last checked **November 2026**. 2027/28 and later assume today's rules.

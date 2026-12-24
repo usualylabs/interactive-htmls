@@ -14,7 +14,7 @@ A free, single-file workbook for learning major and minor triads and their inver
 Standard Western music theory. Inspired by online piano lessons on chords and inversions, including Jason Zachariah's "72 chords" lessons; not affiliated or endorsed. All text and code are original.
 
 ## Privacy
-No network requests apart from one anonymous, cookie-free visit count. Ticks are saved only in your browser.
+No network requests. Ticks are saved only in your browser.
 
 ## Disclaimer
 Educational study aid, provided as is. Not a substitute for a teacher.

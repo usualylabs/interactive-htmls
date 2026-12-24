@@ -22,7 +22,7 @@ A free, single-file tool for people **preparing a UK indefinite leave to remain 
 - The checklist and letter templates are Usualy Labs' own, based on a past Skilled Worker ILR application. No real applicant's or employer's details are included; the examples use invented names.
 
 ## Privacy
-No cookies; the only network request is one anonymous visit count (Cloudflare Web Analytics). Answers stay in the browser tab and are lost when it closes, unless you save them to a file on your own device. Word files are made in the browser. Only the theme choice is remembered. Never post personal or passport details in a GitHub issue.
+No network requests, cookies or analytics. Answers stay in the browser tab and are lost when it closes, unless you save them to a file on your own device. Word files are made in the browser. Only the theme choice is remembered. Never post personal or passport details in a GitHub issue.
 
 ## Limits
 - Letter wording is in English and needs checking by you and your employer before signing. Every placeholder must be replaced.

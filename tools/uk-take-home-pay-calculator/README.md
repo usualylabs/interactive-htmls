@@ -12,7 +12,7 @@ A free, single-file calculator for UK take-home pay and contractor comparisons, 
 HMRC / GOV.UK 2026/27 rates and thresholds, Scottish income tax bands, Student Loans Company thresholds, GOV.UK IR35 guidance. Day rates and expenses are illustrative. Full credits are in the About section.
 
 ## Privacy
-No network requests apart from one anonymous, cookie-free visit count. Inputs are stored only in your browser.
+No network requests. Inputs are stored only in your browser.
 
 ## Limitations
 - Figures last checked October 2026.

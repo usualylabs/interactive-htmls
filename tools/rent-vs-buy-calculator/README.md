@@ -12,7 +12,7 @@ A free, single-file comparison of buying a home against renting and investing th
 HMRC SDLT rates (from 1 April 2025) and 2026/27 tax. Market growth, rents, rates and returns are editable assumptions. Full credits are in the About section.
 
 ## Privacy
-No network requests apart from one anonymous, cookie-free visit count. Inputs are stored only in your browser.
+No network requests. Inputs are stored only in your browser.
 
 ## Disclaimer
 Illustrations only, not financial, mortgage or property advice.

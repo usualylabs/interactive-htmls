@@ -27,7 +27,7 @@ Light, dark or automatic theme.
 - The checklist, sponsor advice and letter templates are Usualy Labs' own, based on past family visit applications. No real applicant's details are included; the example uses invented names.
 
 ## Privacy
-No cookies; the only network request is one anonymous visit count (Cloudflare Web Analytics). Answers stay in the browser tab and are lost when it closes, unless you save them to a file on your own device. Word files are made in the browser. Only the theme choice is remembered. Never post personal or passport details in a GitHub issue.
+No network requests, cookies or analytics. Answers stay in the browser tab and are lost when it closes, unless you save them to a file on your own device. Word files are made in the browser. Only the theme choice is remembered. Never post personal or passport details in a GitHub issue.
 
 ## Limits
 - Covers family and friends visits on a Standard Visitor visa only: not business, study, medical or marriage visits, or ETAs.

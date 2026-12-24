@@ -13,7 +13,7 @@ A free, single-file planner for clearing several debts at once. Works in any cur
 General repayment methods; UK minimum-payment examples follow FCA consumer credit rules. All rates and balances are illustrative. Full credits are in the tool's About section.
 
 ## Privacy
-No network requests apart from one anonymous, cookie-free visit count. Inputs are stored only in your browser.
+No network requests. Inputs are stored only in your browser.
 
 ## Free debt help
 MoneyHelper, StepChange, National Debtline and Citizens Advice give free, confidential debt advice.
