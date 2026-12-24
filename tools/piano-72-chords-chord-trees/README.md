@@ -14,7 +14,7 @@ A free, single-file practice sheet showing every major and minor triad in every 
 Standard Western music theory. The chord-trees practice idea is credited to piano teacher Jason Zachariah; Usualy Labs is not affiliated with or endorsed by him. All text, diagrams and code are original.
 
 ## Privacy
-No network requests. Ticks are saved only in your browser.
+No network requests apart from one anonymous, cookie-free visit count. Ticks are saved only in your browser.
 
 ## Disclaimer
 Educational study aid, provided as is. Not a substitute for a teacher.
