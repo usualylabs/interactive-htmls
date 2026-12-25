@@ -1,6 +1,12 @@
 # Changelog – SAYE Sale Planner
 Format: [Keep a Changelog](https://keepachangelog.com/), versions: [SemVer](https://semver.org/).
 
+## [1.5.0] – 2026-12-25
+### Added
+- A new colour theme, Money (green): a deep green header on a pale page, as in the OpenBaya app's Money. Eleven themes plus Auto, and the choice still applies to every Usualy Labs page.
+### Fixed
+- Blossom and Meadow: small print, links and green labels are darker, so they are easier to read.
+
 ## [1.4.0] – 2026-12-24
 ### Added
 - Four more colour themes: Emerald (light), Graphite, Editorial (light) and Editorial night, as in the OpenBaya app. That makes ten plus Auto, and the choice still applies to every Usualy Labs page.
